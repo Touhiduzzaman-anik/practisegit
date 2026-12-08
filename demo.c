@@ -16,7 +16,6 @@ int main() {
     }
 
     printf("No solution found\n");
-    //this is our first demo
 
     return 0;
 }
